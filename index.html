@@ -1,0 +1,729 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Presevi Industries Pvt. Ltd. | Electronic Controllers ODM</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+  <!-- TOP BAR -->
+  <div class="top-bar">
+    <div class="container">
+      <div class="top-bar-links">
+        <a href="tel:+919445092563">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path
+              d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z" />
+          </svg>
+          +91 9445092563
+        </a>
+        <a href="mailto:info@presevi.in">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path
+              d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" />
+          </svg>
+          info@presevi.in
+        </a>
+      </div>
+      <div class="top-bar-right">
+        <span class="badge">ODM Since 1985</span>
+        <span>Chennai, India</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="navbar-logo">
+        <img src="assets/images/logo.png" alt="Presevi Logo" onerror="this.style.display='none'">
+        <div class="brand-text">
+          <img class="logo-png" src="Screenshot 2026-03-05 221059.png" alt="">
+          <div style="display: flex; flex-direction: column; margin-top: 8px;">
+
+            <span class="brand-name">PRESEVI</span>
+            <span class="brand-sub">Industries Pvt. Ltd.</span>
+          </div>
+
+        </div>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li>
+          <span>Sectors <svg class="chevron" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M7 10l5 5 5-5z" />
+            </svg></span>
+          <ul class="dropdown">
+            <li><a href="sector.html#hvac">HVAC &amp; Allied Products</a></li>
+            <li><a href="sector.html#energy">Energy</a></li>
+            <li><a href="sector.html#hospitality">Hospitality</a></li>
+            <li><a href="sector.html#telecom">Telecom</a></li>
+            <li><a href="sector.html#agriculture">Agriculture</a></li>
+            <li><a href="sector.html#general">General</a></li>
+          </ul>
+        </li>
+        <li>
+          <span>Catalogue <svg class="chevron" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M7 10l5 5 5-5z" />
+            </svg></span>
+          <ul class="dropdown">
+            <li><a href="booklet.pdf">Presevi Catalogue</a></li>
+            <li><a href="#">HVAC &amp; Allied Products</a></li>
+            <li><a href="#">Energy</a></li>
+            <li><a href="#">Hospitality</a></li>
+            <li><a href="#">Telecom</a></li>
+            <li><a href="#">Agriculture</a></li>
+            <li><a href="#">General</a></li>
+          </ul>
+        </li>
+        <li>
+          <span>News <svg class="chevron" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M7 10l5 5 5-5z" />
+            </svg></span>
+          <ul class="dropdown">
+            <li><a href="https://drive.google.com/file/d/1IHWkIKGN5vOuha6ZZgZuiY-788Ej8OOj/view" target="_blank">Our
+                Publications</a></li>
+            <li><a href="under.html">New Product Launch</a></li>
+            <li><a href="under.html">Events</a></li>
+          </ul>
+        </li>
+        <li><a href="career.html">Career</a></li>
+        <li>
+          <span>Contact <svg class="chevron" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M7 10l5 5 5-5z" />
+            </svg></span>
+          <ul class="dropdown">
+            <li><a href="sales.html">Sales Support</a></li>
+            <li><a href="service.html">Service Support</a></li>
+            <li><a href="design.html">Design Support</a></li>
+            <li><a href="adminstrative.html">Administrative</a></li>
+            <li><a href="feedback.html">Customer Feedback</a></li>
+          </ul>
+        </li>
+        <li><a href="contact.html" class="nav-cta">Get in Touch</a></li>
+      </ul>
+      <div class="hamburger" onclick="toggleNav()">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- MOBILE NAV -->
+  <div class="mobile-nav" id="mobileNav">
+    <div class="mobile-nav-header">
+      <span class="brand-name">PRESEVI</span>
+      <button class="mobile-close" onclick="toggleNav()">&#x2715;</button>
+    </div>
+    <div class="mobile-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="sector.html">Sectors</a>
+      <a href="booklet.pdf">Catalogue</a>
+      <a href="career.html">Career</a>
+      <a href="contact.html">Contact Us</a>
+    </div>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg-grid"></div>
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-badge">&#x25CF; Established 1985 &nbsp;&middot;&nbsp; ODM Leader</div>
+        <h1>Engineering <span class="gold">Precision</span><br>Powering Industries<br>Across the Globe</h1>
+        <p>Original Design Manufacturer of advanced electronic controllers for HVAC, Energy, Hospitality, Telecom and
+          Agriculture — engineered with 4 decades of expertise.</p>
+        <div class="hero-actions">
+          <a href="sector.html" class="btn-gold">Explore Sectors &rarr;</a>
+          <a href="nicholas-doherty-pONBhDyOFoM-unsplash.jpg"
+            target="_blank" class="btn-ghost">Company Presentation</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat">
+            <div class="stat-num">40+</div>
+            <div class="stat-lbl">Years Experience</div>
+          </div>
+          <div class="stat">
+            <div class="stat-num">6</div>
+            <div class="stat-lbl">Industry Sectors</div>
+          </div>
+          <div class="stat">
+            <div class="stat-num">22+</div>
+            <div class="stat-lbl">Products</div>
+          </div>
+          <div class="stat">
+            <div class="stat-num">2</div>
+            <div class="stat-lbl">Mfg. Facilities</div>
+          </div>
+        </div>
+      </div>
+      <!-- <div class="hero-cards">
+        <div class="hcard full">
+          <div class="hcard-icon">&#x1F3ED;</div>
+          <h3>Original Design Manufacturer</h3>
+          <p>End-to-end product development with independent R&amp;D and dual manufacturing facilities in Chennai.</p>
+        </div>
+        <div class="hcard">
+          <div class="hcard-icon">&#x1F52C;</div>
+          <h3>R&amp;D Division</h3>
+          <p>Cutting-edge embedded systems, power electronics &amp; mechatronics.</p>
+        </div>
+        <div class="hcard">
+          <div class="hcard-icon">&#x2705;</div>
+          <h3>Quality Standards</h3>
+          <p>EMC, EMI, FMECA, MTBF at every design stage.</p>
+        </div>
+      </div> -->
+    </div>
+  </section>
+
+  <!-- SECTORS -->
+  <section class="section">
+    <div class="container">
+      <div class="sec-header">
+        <span class="tag">What We Serve</span>
+        <h2>Major Areas of <span>Work</span></h2>
+        <p>Delivering intelligent electronic control solutions across six critical industry verticals.</p>
+        <div class="divider"></div>
+      </div>
+      <div class="sectors-grid">
+        <div class="sector-card">
+          <img src="https://images.unsplash.com/photo-1621905251189-08b45249a9c5?w=600&q=75" alt="HVAC" loading="lazy">
+          <div class="sector-overlay">
+            <div class="s-icon">&#x2744;&#xFE0F;</div>
+            <h3>HVAC &amp; Allied Products</h3>
+            <p>Precision temperature, humidity and CO&#x2082; controllers for HVAC systems.</p>
+            <a href="https://drive.google.com/drive/folders/1aqeDIpzIqKjIyYGTQeK0kiA7Obx5ec6i" class="s-btn"
+              target="_blank">View Products &rarr;</a>
+          </div>
+        </div>
+        <div class="sector-card">
+          <img src="https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?w=600&q=75" alt="Energy"
+            loading="lazy">
+          <div class="sector-overlay">
+            <div class="s-icon">&#x26A1;</div>
+            <h3>Energy</h3>
+            <p>Smart energy-saving solutions: dimmers, timers and welding energy savers.</p>
+            <a href="https://drive.google.com/drive/folders/1fqhLPVWoOisE036fwaL9JkY9AN_x9YgX" class="s-btn"
+              target="_blank">View Products &rarr;</a>
+          </div>
+        </div>
+        <div class="sector-card">
+          <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=600&q=75" alt="Hospitality"
+            loading="lazy">
+          <div class="sector-overlay">
+            <div class="s-icon">&#x1F3E8;</div>
+            <h3>Hospitality</h3>
+            <p>Room control systems, key card switches and AV interface panels.</p>
+            <a href="https://drive.google.com/drive/folders/1iYjQDgG76Sa9-yRkblPCssGEh0OCuLbQ" class="s-btn"
+              target="_blank">View Products &rarr;</a>
+          </div>
+        </div>
+        <div class="sector-card">
+          <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=75" alt="Telecom" loading="lazy">
+          <div class="sector-overlay">
+            <div class="s-icon">&#x1F4E1;</div>
+            <h3>Telecom</h3>
+            <p>Shelter guard controllers and precision AC management for telecom sites.</p>
+            <a href="https://drive.google.com/drive/folders/1N54trF7AhL_YOJLuiZ3K8hm6jnpQHJRN" class="s-btn"
+              target="_blank">View Products &rarr;</a>
+          </div>
+        </div>
+        <div class="sector-card">
+          <img src="https://images.unsplash.com/photo-1574943320219-553eb213f72d?w=600&q=75" alt="Agriculture"
+            loading="lazy">
+          <div class="sector-overlay">
+            <div class="s-icon">&#x1F33E;</div>
+            <h3>Agriculture</h3>
+            <p>Cyclic timers, liquid level controllers and environmental monitoring.</p>
+            <a href="https://drive.google.com/drive/folders/1FFJs7VUoMixhcCPLRpSf8wqUPPvaIyOv" class="s-btn"
+              target="_blank">View Products &rarr;</a>
+          </div>
+        </div>
+        <div class="sector-card">
+          <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=600&q=75" alt="General"
+            loading="lazy">
+          <div class="sector-overlay">
+            <div class="s-icon">&#x2699;&#xFE0F;</div>
+            <h3>General</h3>
+            <p>Versatile industrial controllers for a wide range of applications.</p>
+            <a href="https://drive.google.com/drive/folders/1pegJ4G3Z6UmPZxhlwdwLfJZc8I_5b_0t" class="s-btn"
+              target="_blank">View Products &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section bg-light">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-img-wrap">
+          <div class="about-img-main">
+            <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=800&q=80"
+              alt="Presevi Manufacturing">
+          </div>
+          <div class="about-years-badge">
+            <div class="years-num">40</div>
+            <div class="years-lbl">Years of<br>Excellence</div>
+          </div>
+        </div>
+        <div class="about-content">
+          <span class="tag">Who We Are</span>
+          <h2>Presevi Industries <span>Pvt. Ltd.</span></h2>
+          <p>Established in <strong>1985</strong> in Chennai, India, Presevi Industries is an Original Design
+            Manufacturer (ODM) of electronic controllers for the appliance industry with an independent R&amp;D division
+            and two manufacturing facilities.</p>
+          <p>We have a strong foundation in engineering physics, applied mathematics, instrumentation, power
+            electronics, embedded controller development and nearly four decades of expertise in mechatronic system
+            design.</p>
+          <div class="about-features">
+            <div class="af">
+              <div class="af-icon">&#x1F527;</div>
+              <div>
+                <h4>Independent R&amp;D</h4>
+                <p>In-house design &amp; innovation labs</p>
+              </div>
+            </div>
+            <div class="af">
+              <div class="af-icon">&#x1F3D7;&#xFE0F;</div>
+              <div>
+                <h4>Dual Manufacturing</h4>
+                <p>Two fully equipped facilities</p>
+              </div>
+            </div>
+            <div class="af">
+              <div class="af-icon">&#x1F4CA;</div>
+              <div>
+                <h4>SQC Techniques</h4>
+                <p>Statistical quality control</p>
+              </div>
+            </div>
+            <div class="af">
+              <div class="af-icon">&#x1F6E1;&#xFE0F;</div>
+              <div>
+                <h4>EMC/EMI Certified</h4>
+                <p>FMECA, FTA, MTBF reliability</p>
+              </div>
+            </div>
+          </div>
+          <div class="about-btns">
+            <a href="about.html" class="btn-gold" style="padding:12px 24px;font-size:14px;">Learn More</a>
+            <a href="https://docs.google.com/presentation/d/1Jt8MlmkMD0OOYrx9kC9BfTHHslyXcmmw/edit?usp=sharing"
+              target="_blank" class="btn-border">&#x1F4E5; Download Presentation</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY PRESEVI -->
+  <section class="section">
+    <div class="container">
+      <div class="sec-header">
+        <span class="tag">Our Strengths</span>
+        <h2>Why Choose <span>Presevi</span>?</h2>
+        <p>Engineering excellence combined with four decades of experience to deliver reliable, innovative solutions.
+        </p>
+        <div class="divider"></div>
+      </div>
+      <div class="why-grid">
+        <div class="why-card">
+          <div class="why-icon">&#x1F3C6;</div>
+          <h3>4 Decades of Expertise</h3>
+          <p>40+ years of continuous innovation in electronic controller manufacturing makes us a trusted industry
+            leader.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-icon">&#x1F52C;</div>
+          <h3>Advanced R&amp;D Capabilities</h3>
+          <p>Independent R&amp;D division employing core engineering physics, applied mathematics, and embedded system
+            development.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-icon">&#x1F6E1;&#xFE0F;</div>
+          <h3>Reliability-First Engineering</h3>
+          <p>EMC, EMI, FMECA, FTA, MTTR, MTBF methodologies applied from the earliest stages of every design.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-icon">&#x2699;&#xFE0F;</div>
+          <h3>Complete ODM Services</h3>
+          <p>From concept to production — design, engineering, manufacturing, and after-sales service all under one
+            roof.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-icon">&#x1F30D;</div>
+          <h3>Multi-Sector Expertise</h3>
+          <p>Serving HVAC, Energy, Hospitality, Telecom, Agriculture and General industries with purpose-built
+            solutions.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-icon">&#x1F91D;</div>
+          <h3>Prompt After-Sales Service</h3>
+          <p>Dedicated support teams for sales, service, design and administrative needs ensure seamless experience.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCTS -->
+  <section class="section bg-light">
+    <div class="container">
+      <div class="sec-header">
+        <span class="tag">Product Range</span>
+        <h2>Our Major <span>Products</span></h2>
+        <p>Precision-engineered electronic controllers for diverse industry applications.</p>
+        <div class="divider"></div>
+      </div>
+      <div class="products-grid">
+        <div class="prod-card">
+          <div class="prod-img"><img src="assets/images/products/1.jpg" alt="Digital Timer Controller" loading="lazy">
+          </div>
+          <div class="prod-info">
+            <h4>Digital Timer Controller</h4><span class="prod-tag">General</span>
+          </div>
+        </div>
+        <div class="prod-card">
+          <div class="prod-img"><img src="assets/images/products/2.jpg" alt="Bypass Switch Controller" loading="lazy">
+          </div>
+          <div class="prod-info">
+            <h4>Bypass Switch Controller</h4><span class="prod-tag">HVAC</span>
+          </div>
+        </div>
+        <div class="prod-card">
+          <div class="prod-img"><img src="assets/images/products/3.jpg" alt="CO2 Monitoring Controller" loading="lazy">
+          </div>
+          <div class="prod-info">
+            <h4>CO&#x2082; Monitoring Controller</h4><span class="prod-tag">HVAC</span>
+          </div>
+        </div>
+        <div class="prod-card">
+          <div class="prod-img"><img src="assets/images/products/4.jpg" alt="Cordless Remote Controller" loading="lazy">
+          </div>
+          <div class="prod-info">
+            <h4>Cordless Remote Controller</h4><span class="prod-tag">General</span>
+          </div>
+        </div>
+        <div class="prod-card">
+          <div class="prod-img"><img src="assets/images/products/5.jpg" alt="Dimmer Controller" loading="lazy"></div>
+          <div class="prod-info">
+            <h4>Dimmer Controller</h4><span class="prod-tag">Energy</span>
+          </div>
+        </div>
+        <div class="prod-card">
+          <div class="prod-img"><img src="assets/images/products/6.jpg" alt="Dual Set Point Controller" loading="lazy">
+          </div>
+          <div class="prod-info">
+            <h4>Dual Set Point Controller</h4><span class="prod-tag">HVAC</span>
+          </div>
+        </div>
+        <div class="prod-card">
+          <div class="prod-img"><img src="assets/images/products/7.jpg" alt="Temp Humidity Indicator" loading="lazy">
+          </div>
+          <div class="prod-info">
+            <h4>Temperature &amp; Humidity Indicator</h4><span class="prod-tag">Agriculture</span>
+          </div>
+        </div>
+        <div class="prod-card">
+          <div class="prod-img"><img src="assets/images/products/8.jpg" alt="Free Cooling Controller" loading="lazy">
+          </div>
+          <div class="prod-info">
+            <h4>Free Cooling Controller</h4><span class="prod-tag">HVAC</span>
+          </div>
+        </div>
+        <div class="prod-card">
+          <div class="prod-img"><img src="assets/images/products/9.jpg" alt="General Purpose Controller" loading="lazy">
+          </div>
+          <div class="prod-info">
+            <h4>General Purpose Controller</h4><span class="prod-tag">General</span>
+          </div>
+        </div>
+        <div class="prod-card">
+          <div class="prod-img"><img src="assets/images/products/10.jpg" alt="Precision AC Controller" loading="lazy">
+          </div>
+          <div class="prod-info">
+            <h4>Precision AC Controller</h4><span class="prod-tag">HVAC</span>
+          </div>
+        </div>
+        <div class="prod-card">
+          <div class="prod-img"><img src="assets/images/products/11.jpg" alt="Room Humidity Controller" loading="lazy">
+          </div>
+          <div class="prod-info">
+            <h4>Room Temp &amp; Humidity Controller</h4><span class="prod-tag">Hospitality</span>
+          </div>
+        </div>
+        <div class="prod-card">
+          <div class="prod-img"><img src="assets/images/products/12.jpg" alt="Hospitality Room Panel" loading="lazy">
+          </div>
+          <div class="prod-info">
+            <h4>Hospitality Room Control Panel</h4><span class="prod-tag">Hospitality</span>
+          </div>
+        </div>
+        <div class="prod-card">
+          <div class="prod-img"><img src="assets/images/products/13.jpg" alt="AV Interface Panel" loading="lazy"></div>
+          <div class="prod-info">
+            <h4>AV Interface Control Panel</h4><span class="prod-tag">Hospitality</span>
+          </div>
+        </div>
+        <div class="prod-card">
+          <div class="prod-img"><img src="assets/images/products/14.jpg" alt="Room Privacy Switch" loading="lazy"></div>
+          <div class="prod-info">
+            <h4>Room Privacy &amp; Service Switch</h4><span class="prod-tag">Hospitality</span>
+          </div>
+        </div>
+        <div class="prod-card">
+          <div class="prod-img"><img src="assets/images/products/15.jpg" alt="IP65 Industrial Panel" loading="lazy">
+          </div>
+          <div class="prod-info">
+            <h4>IP65 Industrial Control Panel</h4><span class="prod-tag">General</span>
+          </div>
+        </div>
+        <div class="prod-card">
+          <div class="prod-img"><img src="assets/images/products/16.jpg" alt="Key Card Power Switch" loading="lazy">
+          </div>
+          <div class="prod-info">
+            <h4>Hotel Key Card Power Switch</h4><span class="prod-tag">Hospitality</span>
+          </div>
+        </div>
+        <div class="prod-card">
+          <div class="prod-img"><img src="assets/images/products/17.jpg" alt="Liquid Level Controller" loading="lazy">
+          </div>
+          <div class="prod-info">
+            <h4>Liquid Level Controller</h4><span class="prod-tag">Agriculture</span>
+          </div>
+        </div>
+        <div class="prod-card">
+          <div class="prod-img"><img src="assets/images/products/18.jpg" alt="PAC Controller" loading="lazy"></div>
+          <div class="prod-info">
+            <h4>PAC Controller with BMS</h4><span class="prod-tag">HVAC</span>
+          </div>
+        </div>
+        <div class="prod-card">
+          <div class="prod-img"><img src="assets/images/products/19.jpg" alt="Controlled Power Socket" loading="lazy">
+          </div>
+          <div class="prod-info">
+            <h4>Controlled Power Socket with Timer</h4><span class="prod-tag">Energy</span>
+          </div>
+        </div>
+        <div class="prod-card">
+          <div class="prod-img"><img src="assets/images/products/20.jpg" alt="Shelter Guard Controller" loading="lazy">
+          </div>
+          <div class="prod-info">
+            <h4>Shelter Guard Controller</h4><span class="prod-tag">Telecom</span>
+          </div>
+        </div>
+        <div class="prod-card">
+          <div class="prod-img"><img src="assets/images/products/21.jpg" alt="Split AC Controller" loading="lazy"></div>
+          <div class="prod-info">
+            <h4>Split Air Conditioner Controller</h4><span class="prod-tag">HVAC</span>
+          </div>
+        </div>
+        <div class="prod-card">
+          <div class="prod-img"><img src="assets/images/products/22.jpg" alt="Cycling Timer" loading="lazy"></div>
+          <div class="prod-info">
+            <h4>Cycling Timer with Rotary Switch</h4><span class="prod-tag">General</span>
+          </div>
+        </div>
+      </div>
+      <div class="center-btn">
+        <a href="sector.html" class="btn-gold">View All Products &rarr;</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CLIENTS -->
+  <section class="section">
+    <div class="container">
+      <div class="sec-header">
+        <span class="tag">Trusted By</span>
+        <h2>Our <span>Clients</span></h2>
+        <p>Proud to serve leading companies across India and beyond.</p>
+        <div class="divider"></div>
+      </div>
+    </div>
+    <div class="marquee-wrap">
+      <div class="marquee-track">
+        <div class="c-logo"><img src="assets/images/client/c1.jpg" alt="Client"></div>
+        <div class="c-logo"><img src="assets/images/client/c2.jpg" alt="Client"></div>
+        <div class="c-logo"><img src="assets/images/client/c3.jpg" alt="Client"></div>
+        <div class="c-logo"><img src="assets/images/client/c4.jpg" alt="Client"></div>
+        <div class="c-logo"><img src="assets/images/client/c5.jpg" alt="Client"></div>
+        <div class="c-logo"><img src="assets/images/client/c6.jpg" alt="Client"></div>
+        <div class="c-logo"><img src="assets/images/client/c7.jpg" alt="Client"></div>
+        <div class="c-logo"><img src="assets/images/client/c8.jpg" alt="Client"></div>
+        <div class="c-logo"><img src="assets/images/client/c9.jpg" alt="Client"></div>
+        <div class="c-logo"><img src="assets/images/client/c10.jpg" alt="Client"></div>
+        <div class="c-logo"><img src="assets/images/client/c11.jpg" alt="Client"></div>
+        <div class="c-logo"><img src="assets/images/client/c12.jpg" alt="Client"></div>
+        <div class="c-logo"><img src="assets/images/client/c13.jpg" alt="Client"></div>
+        <div class="c-logo"><img src="assets/images/client/c14.jpg" alt="Client"></div>
+        <div class="c-logo"><img src="assets/images/client/c15.jpg" alt="Client"></div>
+        <div class="c-logo"><img src="assets/images/client/c16.jpg" alt="Client"></div>
+        <div class="c-logo"><img src="assets/images/client/c17.jpg" alt="Client"></div>
+        <!-- Duplicate for seamless loop -->
+        <div class="c-logo"><img src="assets/images/client/c1.jpg" alt="Client"></div>
+        <div class="c-logo"><img src="assets/images/client/c2.jpg" alt="Client"></div>
+        <div class="c-logo"><img src="assets/images/client/c3.jpg" alt="Client"></div>
+        <div class="c-logo"><img src="assets/images/client/c4.jpg" alt="Client"></div>
+        <div class="c-logo"><img src="assets/images/client/c5.jpg" alt="Client"></div>
+        <div class="c-logo"><img src="assets/images/client/c6.jpg" alt="Client"></div>
+        <div class="c-logo"><img src="assets/images/client/c7.jpg" alt="Client"></div>
+        <div class="c-logo"><img src="assets/images/client/c8.jpg" alt="Client"></div>
+        <div class="c-logo"><img src="assets/images/client/c9.jpg" alt="Client"></div>
+        <div class="c-logo"><img src="assets/images/client/c10.jpg" alt="Client"></div>
+        <div class="c-logo"><img src="assets/images/client/c11.jpg" alt="Client"></div>
+        <div class="c-logo"><img src="assets/images/client/c12.jpg" alt="Client"></div>
+        <div class="c-logo"><img src="assets/images/client/c13.jpg" alt="Client"></div>
+        <div class="c-logo"><img src="assets/images/client/c14.jpg" alt="Client"></div>
+        <div class="c-logo"><img src="assets/images/client/c15.jpg" alt="Client"></div>
+        <div class="c-logo"><img src="assets/images/client/c16.jpg" alt="Client"></div>
+        <div class="c-logo"><img src="assets/images/client/c17.jpg" alt="Client"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section">
+    <div class="container">
+      <div class="cta-inner">
+        <h2>Ready to Partner with Presevi?</h2>
+        <p>Get in touch with our team for a customized electronic control solution tailored to your needs.</p>
+        <div class="cta-btns">
+          <a href="contact.html" class="btn-white">Contact Us Today</a>
+          <a href="booklet.pdf" target="_blank" class="btn-ghost">&#x1F4C4; Download Catalogue</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-top">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <div class="f-logo-text">PRESEVI</div>
+            <div class="f-logo-sub">Industries Pvt. Ltd.</div>
+            <p>An Original Design Manufacturer of electronic controllers since 1985, headquartered in Chennai, India.
+            </p>
+            <div class="f-socials">
+              <a href="mailto:info@presevi.in" class="f-social">&#x2709;</a>
+              <a href="tel:+919445092563" class="f-social">&#x1F4DE;</a>
+              <a href="https://wa.me/918148750289" target="_blank" class="f-social">&#x1F4AC;</a>
+            </div>
+          </div>
+          <div class="footer-col">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="sector.html">Sectors</a></li>
+              <li><a href="booklet.pdf">Catalogue</a></li>
+              <li><a href="career.html">Career</a></li>
+              <li><a href="why-presevi.pdf">Why Presevi</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Sectors</h4>
+            <ul>
+              <li><a href="sector.html#hvac">HVAC &amp; Allied</a></li>
+              <li><a href="sector.html#energy">Energy</a></li>
+              <li><a href="sector.html#hospitality">Hospitality</a></li>
+              <li><a href="sector.html#telecom">Telecom</a></li>
+              <li><a href="sector.html#agriculture">Agriculture</a></li>
+              <li><a href="sector.html#general">General</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Contact Us</h4>
+            <div class="f-contact">
+              <div class="f-ci"><span>&#x1F4CD;</span>
+                <div>16, Pillayar Kovil Street, Kanakam,<br>Tharamani Post, Chennai – 600113, India.</div>
+              </div>
+              <div class="f-ci"><span>&#x1F4DE;</span>
+                <div>
+                  <a href="tel:+914422542354">+91 44 2254 2354</a>
+                  <a href="tel:+919445092563">+91 94450 92563</a>
+                  <a href="tel:+918148750289">+91 81487 50289</a>
+                </div>
+              </div>
+              <div class="f-ci"><span>&#x2709;</span>
+                <div>
+                  <a href="mailto:info@presevi.in">info@presevi.in</a>
+                  <a href="mailto:sales@presevi.in">sales@presevi.in</a>
+                  <a href="mailto:marketing@presevi.in">marketing@presevi.in</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <span>&copy; 2025 Presevi Industries Pvt. Ltd. Designed by <a href="https://crescentuniversal.com"
+            target="_blank">Crescent Universal</a>.</span>
+        <div class="f-bottom-links">
+          <a href="why-presevi.pdf">Why Presevi</a>
+          <a href="https://drive.google.com/file/d/1XMHxLbmve9GXl7qQlVNrAKwmgguOPNZ-/view" target="_blank">Quality
+            Policy</a>
+          <a href="feedback.html">Feedback</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING BUTTONS -->
+  <div class="fabs">
+    <a href="https://wa.me/918148750289" class="fab fab-wa" target="_blank" title="WhatsApp">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+        <path
+          d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z" />
+        <path
+          d="M12 0C5.373 0 0 5.373 0 12c0 2.125.558 4.122 1.532 5.853L.057 23.944l6.255-1.642A11.954 11.954 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.927 0-3.73-.51-5.29-1.4l-.38-.223-3.713.975.991-3.621-.248-.387A9.96 9.96 0 012 12c0-5.514 4.486-10 10-10s10 4.486 10 10-4.486 10-10 10z" />
+      </svg>
+    </a>
+    <a href="tel:+919445092563" class="fab fab-call" title="Call">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+        <path
+          d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z" />
+      </svg>
+    </a>
+    <a href="mailto:info@presevi.in" class="fab fab-mail" title="Email">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+        <path
+          d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" />
+      </svg>
+    </a>
+  </div>
+
+  <script>
+    function toggleNav() {
+      const n = document.getElementById('mobileNav');
+      n.classList.toggle('open');
+      document.body.style.overflow = n.classList.contains('open') ? 'hidden' : '';
+    }
+    window.addEventListener('scroll', () => {
+      document.querySelector('.navbar').style.boxShadow =
+        window.scrollY > 10 ? '0 4px 32px rgba(0,0,0,0.13)' : '0 2px 20px rgba(0,0,0,0.08)';
+    });
+    const io = new IntersectionObserver(entries => {
+      entries.forEach(e => {
+        if (e.isIntersecting) { e.target.style.opacity = '1'; e.target.style.transform = 'translateY(0)'; }
+      });
+    }, { threshold: 0.1 });
+    document.querySelectorAll('.sector-card,.prod-card,.why-card,.af').forEach(el => {
+      el.style.opacity = '0'; el.style.transform = 'translateY(24px)';
+      el.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
+      io.observe(el);
+    });
+  </script>
+</body>
+
+</html>
